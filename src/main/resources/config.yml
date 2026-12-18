@@ -1,0 +1,8 @@
+# Tempo de combate em segundos
+combat-seconds: 20
+
+# Use & para cores. Variaveis: {tempo} {player} {killer}
+messages:
+  actionbar: "&cCombate: {tempo}"
+  command-blocked: "&cSaia de combate para usar comandos!"
+  logout-death: "&c{player} deslogou em combate e morreu para {killer}"
